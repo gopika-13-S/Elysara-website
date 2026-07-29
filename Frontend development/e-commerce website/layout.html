@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Elysara Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="ai.js" defer></script>
+</html>   
+</head>
+
+<body>
+  <!-- Header Section -->
+    <div class="header">
+        <div class="logo">Elysara</div>
+
+        <div class="menu">
+            <a href="#">HOME</a>
+            <a href="#">SHOP</a>
+            <a href="#">FEATURES</a>
+            <a href="#">CONTACT</a>
+        </div>
+
+        <div class="right">
+            <div class="cart">🛒</div>
+            <button onclick="window.location.href='login.html'">LOGIN</button>
+            
+        </div>
+    </div>
+    
+    <!-- Banner Section -->
+    <div class="banner">
+        <div>
+            <h1>Welcome to Elysara</h1>
+            <p>Shop the latest trends with best offers</p>
+            <button>Shop Now ➺</button>
+        </div>
+    </div> 
+    
+    <!--bestseller-->
+    <div class="bestsellers">
+    <h2>Bestsellers🌞</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="https://peekaabookids.com/cdn/shop/files/HC_08001.jpg?v=1739291753&width=1946">
+            <h4>Summer Dress</h4>
+            <p>₹1,299</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/14296136/2021/10/12/05f63c90-09c1-4c56-94d4-7f574f77926b1634018699248-WROGN-Men-Jackets-1411634018697615-1.jpg">
+            <h4>Denim Jacket</h4>
+            <p>₹1,899</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://okhai.org/cdn/shop/files/LLK23526880_8.jpg?v=1754287185">
+            <h4>Ethnic Kurti</h4>
+            <p>₹999</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+    </div>
+
+<!--offer-->
+<div class="offer">
+    <h1>Exclusive Offer! 💥</h1>
+    <img src="https://thumbs.dreamstime.com/b/special-offers-3d-golden-7642352.jpg">
+    <p>Get flat 30% OFF on your first purchase!!</p>
+    <button>Shop the Offer</button>
+</div>
+
+<!--reviews-->
+<div class="reviews">
+    <h2>Customer Reviews 👨🏻‍💻</h2>
+
+    <div class="review-box">
+        <div class="review">
+            <p>★ ★ ★ ★ ★</p>
+            <p>Great quality and fast delivery. Loved it!</p>
+            <h4>- Ananya</h4>
+        </div>
+
+        <div class="review">
+            <p>★★★★☆</p>
+            <p>Stylish collections and affordable prices.</p>
+            <h4>- Priya</h4>
+        </div>
+
+        <div class="review">
+            <p>★ ★ ★ ★ ★</p>
+            <p>Best online shopping experience!</p>
+            <h4>- Kavya</h4>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>Elysara</h3>
+            <p>✉ 𝕏 🗐</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links ᯓ➤</h3>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Customer Care 🏠︎</h3>
+            <a href="#">FAQ</a>
+            <a href="#">Returns</a>
+            <a href="#">Shipping</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us ☎︎</h3>
+            <p>Email: support@elysara.com</p>
+            <p>Phone: +91 1234568909</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Elysara. All Rights Reserved.
+    </div>
+</div>
+<!-- CHATBOT -->
+<div id="chatbot" class="chatbot">
+    <div class="chat-header">
+        Elysara AI
+        <span onclick="toggleChat()" style="float:right; cursor:pointer;">✖</span>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <p><b>AI:</b> Hi! 😊</p>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text" id="userInput" placeholder="Type message...">
+        <button onclick="sendMessage()">Send</button>  <!-- ✅ Fixed -->
+    </div>
+</div>
+
+<!-- AI ICON BUTTON -->
+<div id="aiIcon" onclick="toggleChat()">🤖</div>
+</body>
+</html>
