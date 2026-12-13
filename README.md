@@ -21,6 +21,12 @@ Elysara is a front-end e-commerce experience for a fashion brand. It explores ho
 - Customer reviews and exclusive offers
 - Supporting HTML/CSS examples for forms, tables, lists, and media
 
+## Screenshots
+
+![Elysara storefront](docs/screenshots/elysara-home.png)
+
+![Elysara login page](docs/screenshots/elysara-login.png)
+
 ## Tech stack
 
 - HTML5
